@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-13T1030-threads-2026-12-12-field-notes-week-3b--2026-12-13",
+ "piece_id": "2026-12-12-field-notes-week-3b--2026-12-13",
+ "network": "threads",
+ "kind": "text",
+ "publish_at": "2026-12-13T10:30:00+01:00",
+ "caption": "Take the price of US stocks. Divide it by what companies earned on average over the previous ten years.\n\nJohn Campbell and Robert Shiller tracked that ratio across more than a century of US data. Its average: 16. The highest it had ever been: 28, in 1929.\n\nWhat do you think it read in January 2000?",
+ "media": [],
+ "replies": [
+  "44.9. A record that dwarfed 1929.\n\nTheir model pointed to a catastrophic ten-year fall in real prices. They wrote that they didn't find a forecast that extreme credible. They did see real reasons for concern.",
+  "The useful part is quieter. In their data, this one ratio explained about 40% of the ups and downs in ten-year returns.\n\nSo the price you pay matters over a decade. And 60% of the swings it didn't explain. It's a lens for a decade, not a timer.\n\nIn your thesis, give the price its own line: what does it already assume?",
+  "Source: Campbell & Shiller (2001), Valuation Ratios and the Long-Run Stock Market Outlook: An Update, NBER Working Paper 8221.\n\nEducational content. Not investment advice."
+ ],
+ "created_at": "2026-12-11T18:53:12+01:00"
+}

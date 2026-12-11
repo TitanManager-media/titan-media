@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-14T1830-instagram-2026-11-19-the-trial-equal-split",
+ "piece_id": "2026-11-19-the-trial-equal-split",
+ "network": "instagram",
+ "kind": "reel",
+ "publish_at": "2026-12-14T18:30:00+01:00",
+ "caption": "Court is in session. On trial: split your money equally and you're diversified.\n\nFor the prosecution: handed a menu of funds, some people just split it equally, so the menu picks for them. University of California staff, offered one stock fund and four bond funds, had 34% in stocks. TWA pilots, offered five stock funds and one bond fund, had 75% (Benartzi and Thaler, American Economic Review, 2001, p. 81).\n\nFor the defense: a 2009 study ran 14 portfolio optimisation models against a plain equal split on 7 data sets. None was consistently better (DeMiguel, Garlappi and Uppal, Review of Financial Studies, 2009).\n\nVerdict: it's complicated. Equal only works if the parts are different. A world index fund and an S&P 500 index fund had the same 10 companies at the top on Sep 30, 2026: 27.7% of one, 39.0% of the other (iShares fact sheets).\n\nOpen each fund's top 10 holdings and count the names that repeat.\n\nEducational content about method. Not investment advice or a buy/sell recommendation: the decision is yours. Investing involves risk of loss. Titan is not a broker and does not provide advice.",
+ "media": [
+  "https://raw.githubusercontent.com/TitanManager-media/titan-media/main/2026-11-19-the-trial-equal-split/video.mp4"
+ ],
+ "replies": [],
+ "created_at": "2026-12-11T18:49:47+01:00"
+}

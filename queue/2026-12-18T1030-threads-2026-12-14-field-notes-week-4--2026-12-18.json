@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-18T1030-threads-2026-12-14-field-notes-week-4--2026-12-18",
+ "piece_id": "2026-12-14-field-notes-week-4--2026-12-18",
+ "network": "threads",
+ "kind": "text",
+ "publish_at": "2026-12-18T10:30:00+01:00",
+ "caption": "Two economists tried to explain why stocks have paid so much more than bonds over time.\n\nTheir answer had two parts. Losses hurt more than equal gains feel good. And people check their portfolios too often.\n\nFor their model to fit the data, how often did investors have to be judging their portfolios: daily, monthly or yearly?",
+ "media": [],
+ "replies": [
+  "About once a year.\n\nShlomo Benartzi and Richard Thaler called it myopic loss aversion. Investors seemed to choose portfolios as if their horizon were about one year, even with goals decades away.",
+  "Even a year is short for goals decades away. Checking daily is far worse: more looks, more losses seen, every dip feels like news.\n\nThe method: one fixed date a year for the full review, judged against the goal you wrote down, not this year's number. On other days, the only question is whether a rule you wrote has been triggered.",
+  "Source: Benartzi & Thaler, Myopic Loss Aversion and the Equity Premium Puzzle, NBER Working Paper 4369 (1993); Quarterly Journal of Economics 110(1), 1995.\n\nEducational content. Not investment advice."
+ ],
+ "created_at": "2026-12-11T18:56:06+01:00"
+}

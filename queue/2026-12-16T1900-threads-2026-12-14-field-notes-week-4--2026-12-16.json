@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-16T1900-threads-2026-12-14-field-notes-week-4--2026-12-16",
+ "piece_id": "2026-12-14-field-notes-week-4--2026-12-16",
+ "network": "threads",
+ "kind": "text",
+ "publish_at": "2026-12-16T19:00:00+01:00",
+ "caption": "Vanguard ran a simple test.\n\nBuild a portfolio that's half stocks, half bonds. Then never touch it again. Start in 1926, stop in 2014.\n\nThe portfolio was supposed to be 50% stocks.\n\nOn average over those years, how much of it ended up in stocks?",
+ "media": [],
+ "replies": [
+  "81%. At its peak, 97%.\n\nA \"balanced\" portfolio quietly turned into almost all stocks. Its volatility rose to 13.2%, against 9.9% for the same 50/50 rebalanced once a year.",
+  "And left alone, it earned more: 8.9% a year against 8.1%.\n\nSo Vanguard's point isn't that rebalancing earns more. It's that rebalancing keeps the risk you chose. Monthly or yearly made little difference to the results. Monthly took 1,068 rebalancing trades. Yearly, 88.",
+  "The habit: one date a year. Compare each weight with the weight you wrote down. Act only when the gap passes a band you chose in advance.\n\nSource: Zilbering, Jaconetti & Kinniry, Best Practices for Portfolio Rebalancing, Vanguard Research (2015).\n\nEducational content. Not investment advice."
+ ],
+ "created_at": "2026-12-11T18:55:17+01:00"
+}

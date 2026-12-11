@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-11T1900-instagram-2026-12-03-the-trial-perfect-optimizer",
+ "piece_id": "2026-12-03-the-trial-perfect-optimizer",
+ "network": "instagram",
+ "kind": "reel",
+ "publish_at": "2026-12-11T19:00:00+01:00",
+ "caption": "On trial: \"Feed an optimizer past prices and it hands you the perfect portfolio.\"\n\nJagannathan and Ma tested it on 500 US stocks, rebuilding the portfolio every year for 30 years from 1968. With no limits, every version bet at least half the money that stocks would fall, and the most extreme bet 129%. The math leans hardest where the past data is most wrong.\n\nOne simple limit, no bets on stocks falling, trims that data before the math runs. With it, even the plainest version swung about 12% a year, as well as the fancy ones with the same limit. Without limits, the fanciest math swung about 11% a year, but only with bets of up to 129% against stocks.\n\nVerdict: guilty. Without limits, it's a bet nobody should hold. Inside your limits, the math helps.\n\nSet your own limits first: the most any position can weigh. Then let the math work inside them, never the other way round.\n\nSource: Jagannathan and Ma, NBER working paper 8922, 2002; Journal of Finance, 2003.\n\nEducational content. Not investment advice or a buy/sell recommendation. Investing involves risk of loss. Titan Manager is a software tool, not a broker, and does not give advice.",
+ "media": [
+  "https://raw.githubusercontent.com/TitanManager-media/titan-media/main/2026-12-03-the-trial-perfect-optimizer/video.mp4"
+ ],
+ "replies": [],
+ "created_at": "2026-12-11T18:46:29+01:00"
+}

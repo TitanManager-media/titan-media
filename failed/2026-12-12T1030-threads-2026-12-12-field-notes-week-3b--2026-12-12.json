@@ -11,5 +11,7 @@
   "Most people never decide their country split. It builds up on its own, one familiar name at a time.\n\nAdd up how much of your portfolio sits in your own country. Then write one sentence on why you expect home to do better than everywhere else. If the sentence won't come, the number came from habit, not from a decision.",
   "Source: French & Poterba (1991), Investor Diversification and International Equity Markets, American Economic Review 81(2), 222-226. NBER Working Paper 3609.\n\nEducational content. Not investment advice."
  ],
- "created_at": "2026-12-11T18:52:57+01:00"
+ "created_at": "2026-12-11T18:52:57+01:00",
+ "error": "{\"message\": \"Invalid OAuth 2.0 Access Token\", \"type\": \"OAuthException\", \"code\": 190, \"fbtrace_id\": \"As8_Y41Q3C9XNobq9E-xAt4\"}",
+ "failed_at": "2026-12-12T10:17:38.423797+00:00"
 }

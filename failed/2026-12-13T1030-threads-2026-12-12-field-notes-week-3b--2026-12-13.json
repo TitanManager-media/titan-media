@@ -11,5 +11,7 @@
   "The useful part is quieter. In their data, this one ratio explained about 40% of the ups and downs in ten-year returns.\n\nSo the price you pay matters over a decade. And 60% of the swings it didn't explain. It's a lens for a decade, not a timer.\n\nIn your thesis, give the price its own line: what does it already assume?",
   "Source: Campbell & Shiller (2001), Valuation Ratios and the Long-Run Stock Market Outlook: An Update, NBER Working Paper 8221.\n\nEducational content. Not investment advice."
  ],
- "created_at": "2026-12-11T18:53:12+01:00"
+ "created_at": "2026-12-11T18:53:12+01:00",
+ "error": "{\"message\": \"Invalid OAuth 2.0 Access Token\", \"type\": \"OAuthException\", \"code\": 190, \"fbtrace_id\": \"AZIqazy807-6Tc4PllhcLzx\"}",
+ "failed_at": "2026-12-13T10:28:03.286391+00:00"
 }

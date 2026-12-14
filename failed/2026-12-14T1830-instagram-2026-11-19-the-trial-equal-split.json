@@ -9,5 +9,7 @@
   "https://raw.githubusercontent.com/TitanManager-media/titan-media/main/2026-11-19-the-trial-equal-split/video.mp4"
  ],
  "replies": [],
- "created_at": "2026-12-11T18:49:47+01:00"
+ "created_at": "2026-12-11T18:49:47+01:00",
+ "error": "{\"message\": \"Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException\", \"code\": 100, \"error_subcode\": 33, \"fbtrace_id\": \"AtJYOfUutA2VP_LDrNIi5ET\"}",
+ "failed_at": "2026-12-14T17:34:04.509440+00:00"
 }

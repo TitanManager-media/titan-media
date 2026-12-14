@@ -11,5 +11,7 @@
   "Commissions were far higher in the 1990s than they are now. The part that still applies is the habit.\n\nEvery trade is a decision. Before you place one, write down why in two lines. If the reason doesn't fit in two lines, the trade can wait a day.",
   "Source: Barber & Odean (2000), Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors, Journal of Finance 55(2), 773-806.\n\nEducational content. Not investment advice."
  ],
- "created_at": "2026-12-11T18:53:53+01:00"
+ "created_at": "2026-12-11T18:53:53+01:00",
+ "error": "{\"message\": \"Invalid OAuth 2.0 Access Token\", \"type\": \"OAuthException\", \"code\": 190, \"fbtrace_id\": \"A2rHEKHEkLItXDPNzr6NDVR\"}",
+ "failed_at": "2026-12-14T09:36:03.361725+00:00"
 }

@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-20T1030-threads-2026-12-11-field-notes-five-second-multiplication-v2",
+ "piece_id": "2026-12-11-field-notes-five-second-multiplication-v2",
+ "network": "threads",
+ "kind": "text",
+ "publish_at": "2026-12-20T10:30:00+01:00",
+ "caption": "Quick test. You have 5 seconds. No calculator.\n\n8 × 7 × 6 × 5 × 4 × 3 × 2 × 1\n\nWhat's your estimate?\n\nAmos Tversky and Daniel Kahneman gave this to one group of high school students. A second group got it in reverse: 1 × 2 × 3 × 4 × 5 × 6 × 7 × 8. They published the result in Science in 1974.\n\nSame answer either way. Did both groups guess the same?",
+ "media": [],
+ "replies": [
+  "No. The median guess for 8 × 7 × 6... was 2,250. For 1 × 2 × 3... it was 512.\n\nThe right answer is 40,320. Both groups were far too low, and the one that started with small numbers was lowest.\n\nIn 5 seconds you do the first few steps and guess the rest. Whatever those first steps show becomes the anchor.",
+  "Investors do the same with a stock's last few months. A recent run or a recent drop is the first few steps, and it sets the guess for the whole thing.\n\nThe fix is boring. Do the full calculation. Sales, margins, what the price already assumes. Write it down before you open the chart.",
+  "Source: Tversky & Kahneman (1974), Judgment under Uncertainty: Heuristics and Biases, Science 185(4157), 1124-1131.\n\nEducational content. Not investment advice."
+ ],
+ "created_at": "2026-12-15T10:47:26+01:00"
+}

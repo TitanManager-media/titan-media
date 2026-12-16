@@ -11,5 +11,7 @@
   "They also tried it with real money. Season-ticket buyers at the Ohio University Theater were sold, at random, a full-price ticket ($15), $2 off or $7 off.\n\nOver the first five plays, the full-price group used 4.11 tickets on average. The discount groups: 3.32 and 3.29. In the second half of the season, the difference was no longer significant.\n\nSame plays. Only the price on the ticket was different.",
   "In a portfolio, the price you paid is the Michigan ticket. It's spent either way.\n\nSo write two lines before the money goes in: why you're buying, and what would tell you you were wrong. At each review, check the holding against those lines, not against your purchase price.\n\nSource: Arkes & Blumer (1985), The Psychology of Sunk Cost, Organizational Behavior and Human Decision Processes 35, 124-140.\n\nEducational content. Not investment advice."
  ],
- "created_at": "2026-12-11T18:54:51+01:00"
+ "created_at": "2026-12-11T18:54:51+01:00",
+ "error": "{\"message\": \"Invalid OAuth 2.0 Access Token\", \"type\": \"OAuthException\", \"code\": 190, \"fbtrace_id\": \"AnszwWri8IF2HJmutqyKTtr\"}",
+ "failed_at": "2026-12-16T09:48:16.795923+00:00"
 }

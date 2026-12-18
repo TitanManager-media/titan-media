@@ -9,5 +9,7 @@
   "https://raw.githubusercontent.com/TitanManager-media/titan-media/main/2026-12-24-the-trial-santa-claus-rally/video.mp4"
  ],
  "replies": [],
- "created_at": "2026-12-11T18:52:38+01:00"
+ "created_at": "2026-12-11T18:52:38+01:00",
+ "error": "{\"message\": \"Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\", \"type\": \"GraphMethodException\", \"code\": 100, \"error_subcode\": 33, \"fbtrace_id\": \"AvnagLQsHRJLB-Klo1i2Lmd\"}",
+ "failed_at": "2026-12-18T17:32:25.595905+00:00"
 }

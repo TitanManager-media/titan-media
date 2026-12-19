@@ -1,9 +1,9 @@
 {
- "id": "2026-12-19T1030-threads-2026-12-08-field-notes-wheel-of-fortune-v1",
+ "id": "2026-12-19T1321-threads-2026-12-08-field-notes-wheel-of-fortune-v1",
  "piece_id": "2026-12-08-field-notes-wheel-of-fortune-v1",
  "network": "threads",
  "kind": "text",
- "publish_at": "2026-12-19T10:30:00+01:00",
+ "publish_at": "2026-12-19T13:21:00+01:00",
  "caption": "Two psychologists, Amos Tversky and Daniel Kahneman, spun a wheel of fortune in front of people. It landed on a number between 0 and 100.\n\nThen they asked: what percentage of African countries are in the United Nations? Higher or lower than the wheel's number? And what's your estimate?\n\nEveryone could see the wheel had nothing to do with the question.\n\nOne group's wheel showed 10. Another's showed 65. How far apart do you think their answers ended up?",
  "media": [],
  "replies": [
@@ -11,7 +11,5 @@
   "In a portfolio, the wheel is usually the price you paid.\n\n\"I'll sell when it gets back to what I paid.\" The market has never heard of that number. It's your 10 or your 65.\n\nA better starting point: write down what the business is worth to you and why, with the purchase-price column hidden.",
   "Source: Tversky & Kahneman (1974). Judgment under Uncertainty: Heuristics and Biases. Science 185(4157), 1124-1131.\n\nEducational content. Not investment advice."
  ],
- "created_at": "2026-12-15T10:47:16+01:00",
- "error": "{\"message\": \"Invalid OAuth 2.0 Access Token\", \"type\": \"OAuthException\", \"code\": 190, \"fbtrace_id\": \"A3_VMlh9YsnTfuVDjU9P93J\"}",
- "failed_at": "2026-12-19T09:33:16.456668+00:00"
+ "created_at": "2026-12-15T10:47:16+01:00"
 }

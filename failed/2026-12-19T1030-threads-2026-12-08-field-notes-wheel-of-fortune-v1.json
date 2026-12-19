@@ -11,5 +11,7 @@
   "In a portfolio, the wheel is usually the price you paid.\n\n\"I'll sell when it gets back to what I paid.\" The market has never heard of that number. It's your 10 or your 65.\n\nA better starting point: write down what the business is worth to you and why, with the purchase-price column hidden.",
   "Source: Tversky & Kahneman (1974). Judgment under Uncertainty: Heuristics and Biases. Science 185(4157), 1124-1131.\n\nEducational content. Not investment advice."
  ],
- "created_at": "2026-12-15T10:47:16+01:00"
+ "created_at": "2026-12-15T10:47:16+01:00",
+ "error": "{\"message\": \"Invalid OAuth 2.0 Access Token\", \"type\": \"OAuthException\", \"code\": 190, \"fbtrace_id\": \"A3_VMlh9YsnTfuVDjU9P93J\"}",
+ "failed_at": "2026-12-19T09:33:16.456668+00:00"
 }

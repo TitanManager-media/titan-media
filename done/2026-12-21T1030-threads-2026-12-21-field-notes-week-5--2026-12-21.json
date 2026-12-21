@@ -12,6 +12,12 @@
   "Source: Morningstar, Mind the Gap 2026 (Jeffrey Ptak, August 2026), 10 years ended December 31, 2025.\n\nEducational content. Not investment advice."
  ],
  "created_at": "2026-12-15T10:47:37+01:00",
- "error": "{\"message\": \"The requested resource does not exist\", \"code\": 24, \"type\": \"OAuthException\", \"error_subcode\": 4279009, \"is_transient\": false, \"error_user_msg\": \"The media with id 17927532933452481 cannot be found.\", \"error_user_title\": \"Media Not Found\", \"fbtrace_id\": \"AyhZIq1aYqq67XV6SRbJZtp\"}",
- "failed_at": "2026-12-21T09:32:09.516804+00:00"
+ "failed_at": "2026-12-21T09:32:09.516804+00:00",
+ "result": {
+  "media_id": "18179495905458398",
+  "permalink": "https://www.threads.com/@titanmanager.io/post/DhNKaFullXS",
+  "published_at": "2026-12-21T09:31:54+0000",
+  "note": "respuestas 2 y 3 completadas a mano desde el portátil el 21-dic"
+ },
+ "error_first_try": "{\"message\": \"The requested resource does not exist\", \"code\": 24, \"type\": \"OAuthException\", \"error_subcode\": 4279009, \"is_transient\": false, \"error_user_msg\": \"The media with id 17927532933452481 cannot be found.\", \"error_user_title\": \"Media Not Found\", \"fbtrace_id\": \"AyhZIq1aYqq67XV6SRbJZtp\"}"
 }

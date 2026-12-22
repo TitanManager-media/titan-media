@@ -12,6 +12,12 @@
   "Source: Edmans, García & Norli (2007), Sports Sentiment and Stock Returns, Journal of Finance 62(4), 1967-1998.\n\nEducational content. Not investment advice."
  ],
  "created_at": "2026-12-15T10:47:48+01:00",
- "error": "{\"message\": \"The requested resource does not exist\", \"code\": 24, \"type\": \"OAuthException\", \"error_subcode\": 4279009, \"is_transient\": false, \"error_user_msg\": \"The media with id 17927644194452481 cannot be found.\", \"error_user_title\": \"Media Not Found\", \"fbtrace_id\": \"A08dcVTtpq4aOCLfa7EknwI\"}",
- "failed_at": "2026-12-22T10:19:22.936576+00:00"
+ "failed_at": "2026-12-22T10:19:22.936576+00:00",
+ "error_first_try": "{\"message\": \"The requested resource does not exist\", \"code\": 24, \"type\": \"OAuthException\", \"error_subcode\": 4279009, \"is_transient\": false, \"error_user_msg\": \"The media with id 17927644194452481 cannot be found.\", \"error_user_title\": \"Media Not Found\", \"fbtrace_id\": \"A08dcVTtpq4aOCLfa7EknwI\"}",
+ "result": {
+  "media_id": "18097917380292515",
+  "permalink": "https://www.threads.com/@titanmanager.io/post/DhQFHsPDt02",
+  "published_at": "2026-12-22T12:43:25+0000",
+  "note": "reintento desde el portátil el 22-dic (D-0070)"
+ }
 }

@@ -11,5 +11,7 @@
   "If a lost match can move a whole market for a day, it can move one investor's judgment too.\n\nYou won't stop feeling it. What you can do is write your rules for buying and selling on a quiet day. On a loud day, read the rule first.",
   "Source: Edmans, García & Norli (2007), Sports Sentiment and Stock Returns, Journal of Finance 62(4), 1967-1998.\n\nEducational content. Not investment advice."
  ],
- "created_at": "2026-12-15T10:47:48+01:00"
+ "created_at": "2026-12-15T10:47:48+01:00",
+ "error": "{\"message\": \"The requested resource does not exist\", \"code\": 24, \"type\": \"OAuthException\", \"error_subcode\": 4279009, \"is_transient\": false, \"error_user_msg\": \"The media with id 17927644194452481 cannot be found.\", \"error_user_title\": \"Media Not Found\", \"fbtrace_id\": \"A08dcVTtpq4aOCLfa7EknwI\"}",
+ "failed_at": "2026-12-22T10:19:22.936576+00:00"
 }
